@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>
+        Contato | Will PC's
+    </title>
+
+    <link rel="stylesheet" href="file:///C:/Users/SENAI/Desktop/empresa%20ficticia/css/style.css">
+</head>
+
+<body>
+
+
+<header class="cabecalho">
+
+    <div class="container topo">
+
+        <a href="index.html"
+           class="logo">
+
+            Will <span>PC's</span>
+
+        </a>
+
+
+        <nav aria-label="Navegação principal">
+
+            <ul class="menu">
+
+                <li>
+                    <a href="index.html">
+                        Home
+                    </a>
+                </li>
+
+                <li>
+                    <a href="sobre.html">
+                        Sobre
+                    </a>
+                </li>
+
+                <li>
+                    <a href="produtos.html">
+                        Produtos
+                    </a>
+                </li>
+
+                <li>
+                    <a href="contato.html"
+                       class="ativo">
+
+                        Contato
+
+                    </a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+    </div>
+
+</header>
+
+
+<main>
+
+
+<section class="topo-pagina">
+
+    <div class="container">
+
+        <p class="tag">
+            Contato
+        </p>
+
+        <h1>
+            Fale com a Will PC's
+        </h1>
+
+        <p>
+            Entre em contato para tirar dúvidas
+            ou comprar um computador.
+        </p>
+
+    </div>
+
+</section>
+
+
+
+<section class="secao">
+
+    <div class="container contato-grid">
+
+
+        <article class="contato-info">
+
+            <h2>
+                Informações de contato
+            </h2>
+
+            <p>
+                Nossa equipe está pronta para
+                ajudar você a escolher o PC ideal.
+            </p>
+
+
+            <div class="item-contato">
+
+                <h3>
+                    📧 E-mail
+                </h3>
+
+                <p>
+                    contato@willpcs.com.br
+                </p>
+
+            </div>
+
+
+            <div class="item-contato">
+
+                <h3>
+                    📱 Telefone
+                </h3>
+
+                <p>
+                    (92) 99999-1234
+                </p>
+
+            </div>
+
+
+            <div class="item-contato">
+
+                <h3>
+                    🕐 Atendimento
+                </h3>
+
+                <p>
+                    Segunda a sábado<br>
+                    08:00 às 18:00
+                </p>
+
+            </div>
+
+        </article>
+
+
+
+        <form id="form-contato">
+
+
+            <h2>
+                Solicitar atendimento
+            </h2>
+
+
+            <div class="campo">
+
+                <label for="nome">
+                    Nome
+                </label>
+
+                <input type="text"
+                       id="nome"
+                       name="nome"
+                       placeholder="Digite seu nome"
+                       required>
+
+            </div>
+
+
+            <div class="campo">
+
+                <label for="email">
+                    E-mail
+                </label>
+
+                <input type="email"
+                       id="email"
+                       name="email"
+                       placeholder="Digite seu e-mail"
+                       required>
+
+            </div>
+
+
+            <div class="campo">
+
+                <label for="telefone">
+                    Telefone
+                </label>
+
+                <input type="tel"
+                       id="telefone"
+                       name="telefone"
+                       placeholder="(92) 99999-9999">
+
+            </div>
+
+
+            <div class="campo">
+
+                <label for="produto">
+                    Computador de interesse
+                </label>
+
+                <select id="produto"
+                        name="produto"
+                        required>
+
+                    <option value="">
+                        Selecione
+                    </option>
+
+                    <option>
+                        PC Gamer Starter
+                    </option>
+
+                    <option>
+                        PC Gamer RTX
+                    </option>
+
+                    <option>
+                        PC Ryzen 5
+                    </option>
+
+                    <option>
+                        PC Gamer Pro
+                    </option>
+
+                    <option>
+                        PC Office
+                    </option>
+
+                    <option>
+                        PC Home
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <div class="campo">
+
+                <label for="mensagem">
+                    Mensagem
+                </label>
+
+                <textarea id="mensagem"
+                          name="mensagem"
+                          rows="6"
+                          placeholder="Digite sua mensagem..."
+                          required></textarea>
+
+            </div>
+
+
+            <button type="submit"
+                    class="btn">
+
+                Enviar mensagem
+
+            </button>
+
+
+            <p id="status"></p>
+
+
+        </form>
+
+
+    </div>
+
+</section>
+
+
+</main>
+
+
+<footer>
+
+    <div class="container">
+
+        <p>
+            © 2026 Will PC's -
+            Todos os direitos reservados.
+        </p>
+
+    </div>
+
+</footer>
+
+
+<script src="js/script.js"></script>
+
+
+</body>
+
+</html>
